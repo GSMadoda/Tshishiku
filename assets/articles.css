@@ -80,3 +80,8 @@ footer{background:var(--deep);color:#c8d1e6;font-size:14.5px}
 @media(max-width:860px){.foot{grid-template-columns:repeat(2,minmax(0,1fr))}.foot>div:first-child{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
+
+/* no divider lines */
+.list-head,.byline,.prose .note{border:0}
+.legal{border-top:0}
+.acard{border-color:transparent}
