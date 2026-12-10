@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<!--
+  HOW TO ADD AN ARTICLE
+  1. Copy this file to articles/<short-name-with-dashes>.html (that name becomes the web address).
+  2. Fill in every [BRACKETED] value below, including the JSON-LD block and the date (YYYY-MM-DD).
+  3. Delete the "noindex" line: it only exists so this template is never shown in Google.
+  4. Run:  python3 tools/build_articles.py
+     That updates the articles page, the "Latest articles" block on the homepage,
+     the "More articles" block on every article, and sitemap.xml.
+  Files whose names start with "_" (like this one) are skipped.
+-->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>[ARTICLE TITLE] | Tshishiku Attorneys Inc.</title>
+<meta name="description" content="[ONE OR TWO SENTENCES, UNDER 160 CHARACTERS, THAT SAY WHAT THE READER WILL LEARN]">
+<link rel="canonical" href="https://www.tshishikuattorneys.co.za/articles/[FILE-NAME].html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Tshishiku Attorneys Inc.">
+<meta property="og:title" content="[ARTICLE TITLE]">
+<meta property="og:description" content="[SAME AS DESCRIPTION]">
+<meta property="og:url" content="https://www.tshishikuattorneys.co.za/articles/[FILE-NAME].html">
+<meta property="og:image" content="https://www.tshishikuattorneys.co.za/assets/hero.jpg">
+<meta property="article:published_time" content="[YYYY-MM-DD]">
+<meta property="article:section" content="[CATEGORY, e.g. Criminal law]">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lora:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/articles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "[ARTICLE TITLE]",
+  "description": "[SAME AS DESCRIPTION]",
+  "datePublished": "[YYYY-MM-DD]",
+  "author": {"@type": "Person", "name": "Kanku Benjamin Tshishiku", "jobTitle": "Director"},
+  "publisher": {"@type": "LegalService", "name": "Tshishiku Attorneys Inc.", "url": "https://www.tshishikuattorneys.co.za/"},
+  "mainEntityOfPage": "https://www.tshishikuattorneys.co.za/articles/[FILE-NAME].html",
+  "image": "https://www.tshishikuattorneys.co.za/assets/hero.jpg"
+}
+</script>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="../" aria-label="Tshishiku Attorneys Inc. home"><img src="../assets/logo-white.png" alt="Tshishiku Attorneys Inc." width="93" height="52"></a>
+    <nav id="menu">
+      <a href="../#practice">Practice areas</a>
+      <a href="../#about">About</a>
+      <a href="../#attorney">Our attorney</a>
+      <a href="../#faq">FAQs</a>
+      <a href="./" aria-current="page">Articles</a>
+      <a href="../#contact">Contact</a>
+    </nav>
+    <a class="btn gold" href="../#contact">Book a consultation</a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<main>
+<article class="band">
+  <div class="art-head">
+    <p class="crumbs"><a href="../">Home</a> / <a href="./">Articles</a></p>
+    <p class="kick">[CATEGORY]</p>
+    <h1>[ARTICLE TITLE]</h1>
+    <p class="lead">[A SHORT INTRODUCTION OF ONE OR TWO SENTENCES]</p>
+    <div class="byline"><span>By <b>Kanku Benjamin Tshishiku</b>, Director</span><span><time datetime="[YYYY-MM-DD]">[D MONTH YYYY]</time></span></div>
+  </div>
+
+  <div class="prose" style="margin-top:44px">
+    <p>[OPENING PARAGRAPH]</p>
+
+    <h2>[SECTION HEADING]</h2>
+    <p>[PARAGRAPH]</p>
+    <ul>
+      <li>[POINT]</li>
+      <li>[POINT]</li>
+    </ul>
+
+    <h2>[SECTION HEADING]</h2>
+    <p>[PARAGRAPH]</p>
+
+    <p class="note">This article is general information about South African law. It is not legal advice on your matter. Speak to an attorney about your specific situation.</p>
+  </div>
+
+  <aside class="cta-box">
+    <div><h2>Need help with a matter like this?</h2><p>Tell us what happened. Your first conversation with us is free.</p></div>
+    <a class="btn gold" href="../#contact">Book a consultation</a>
+  </aside>
+</article>
+
+<!-- articles:related -->
+<!-- /articles:related -->
+</main>
+
+<footer class="band" style="padding-block:64px 32px">
+  <div class="wrap foot">
+    <div>
+      <img src="../assets/logo-white.png" alt="Tshishiku Attorneys Inc." width="114" height="64">
+      <p style="max-width:34ch">Where your rights matter, your voice is heard, and justice is pursued.</p>
+    </div>
+    <div><h4>Explore</h4><a href="../#practice">Practice areas</a><a href="../#about">About the firm</a><a href="../#attorney">Our attorney</a><a href="./">Articles</a></div>
+    <div><h4>Practice</h4><a href="../#practice">Criminal litigation</a><a href="../#practice">Civil litigation</a><a href="../#practice">Labour law</a><a href="../#practice">Family law</a></div>
+    <div><h4>Contact</h4><p>57 Veld Street<br>Glen Marais, Kempton Park</p><a href="mailto:info@tshishikuattorneys.co.za" style="overflow-wrap:anywhere">info@tshishikuattorneys.co.za</a><a href="tel:+27768443699">076 844 3699</a></div>
+  </div>
+  <div class="legal"><span>© <span id="yr"></span> Tshishiku Attorneys Inc. All rights reserved.</span><span>Information on this site is general and is not legal advice. Personal information is processed in line with POPIA.</span></div>
+</footer>
+<script src="../assets/articles.js"></script>
