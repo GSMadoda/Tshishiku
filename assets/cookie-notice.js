@@ -1,6 +1,6 @@
 // POPIA cookie notice, shared by every page.
 // Include with: <script src="(path to)assets/cookie-notice.js" data-privacy="(path to)privacy.html" defer></script>
-// The site sets no tracking cookies, so this is a notice, not a consent switch.
+// The site sets no tracking cookies (Umami analytics is cookieless), so this is a notice, not a consent switch.
 // If analytics or ad pixels are added later, they must only load after the visitor accepts,
 // and this text and privacy.html must be updated.
 (()=>{
@@ -14,7 +14,7 @@
 .ck button:focus-visible{outline:2px solid #fff;outline-offset:2px}`;
   const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
   const box=document.createElement('div');box.className='ck';box.setAttribute('role','region');box.setAttribute('aria-label','Cookie notice');
-  box.innerHTML=`<p>We do not use tracking or advertising cookies. We only keep what this site needs to work, and we handle your personal information in line with POPIA. <a href="${privacy}">Read our privacy policy</a>.</p><button type="button">OK</button>`;
+  box.innerHTML=`<p>We do not use tracking or advertising cookies. We count visits anonymously, without cookies, and we handle your personal information in line with POPIA. <a href="${privacy}">Read our privacy policy</a>.</p><button type="button">OK</button>`;
   box.querySelector('button').addEventListener('click',()=>{try{localStorage.setItem(KEY,new Date().toISOString())}catch(e){}box.remove()});
   const add=()=>document.body.appendChild(box);
   document.body?add():document.addEventListener('DOMContentLoaded',add);
