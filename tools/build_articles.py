@@ -99,7 +99,7 @@ def main():
 
     today = datetime.date.today().isoformat()
     newest = items[0]["date"] if items else today
-    urls = [(f"{SITE}/", today), (f"{SITE}/articles/", newest)]
+    urls = [(f"{SITE}/", today), (f"{SITE}/articles/", newest), (f"{SITE}/privacy.html", "2026-12-10")]
     urls += [(f'{SITE}/articles/{a["file"]}', a["date"]) for a in items]
     xml = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
