@@ -22,7 +22,7 @@
   "telephone": "+27768443699",
   "email": "info@tshishikuattorneys.co.za",
   "foundingDate": "2026",
-  "founder": {"@type": "Person", "name": "Kanku Benjamin Tshishiku", "jobTitle": "Director"},
+  "founder": {"@type": "Person", "name": "Kanku Benjamin Tshishiku", "jobTitle": "Director", "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "Fidelity Fund Certificate", "recognizedBy": {"@type": "Organization", "name": "Legal Practice Council"}}},
   "address": {"@type": "PostalAddress", "streetAddress": "57 Veld Street, Glen Marais", "addressLocality": "Kempton Park", "addressRegion": "Gauteng", "addressCountry": "ZA"},
   "areaServed": "ZA",
   "knowsAbout": ["Criminal litigation", "Civil litigation", "Bail applications", "Unlawful arrest", "Labour law", "Family law", "Divorce", "Deceased estates", "Immigration law", "Road Accident Fund claims", "Contracts"]
@@ -88,6 +88,8 @@ header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rg
 .hero figure::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1.5px solid var(--gold);z-index:0}
 .hero figure img{position:relative;z-index:1;width:100%;height:auto;aspect-ratio:1100/1136;object-fit:cover;box-shadow:0 24px 48px -24px rgba(11,22,51,.45)}
 .where{margin-top:30px;font-size:14px;color:var(--mute)}
+.where .trust{display:inline-block;margin-top:6px;font-weight:600;color:var(--ink)}
+.where .trust::before{content:"";display:inline-block;width:8px;height:8px;margin-right:8px;border-radius:50%;background:var(--gold);vertical-align:1px}
 @media(max-width:820px){.hero .wrap{grid-template-columns:1fr;min-height:0;gap:0;padding-right:max(5vw,16px)!important}.hero .txt{padding-bottom:8px}.hero figure{margin:28px 18px 56px 0;max-width:460px}}
 /* proof strip */
 .strip{background:var(--card);border-bottom:1px solid var(--line);padding-block:30px;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
@@ -243,7 +245,7 @@ footer{background:var(--deep);color:#c8d1e6;font-size:14.5px}
         <a class="btn ghost" data-wa href="#contact">WhatsApp</a>
         <a class="btn ghost" data-mail-only href="mailto:info@tshishikuattorneys.co.za">Email us</a>
       </div>
-      <p class="where">57 Veld Street, Glen Marais, Kempton Park</p>
+      <p class="where">57 Veld Street, Glen Marais, Kempton Park<br><span class="trust">Registered with the Legal Practice Council · Fidelity Fund Certificate holder</span></p>
     </div>
     <figure><img src="assets/hero.jpg" alt="Kanku Benjamin Tshishiku in court dress" width="1100" height="1136"></figure>
   </div>
@@ -315,6 +317,9 @@ footer{background:var(--deep);color:#c8d1e6;font-size:14.5px}
         <div><dt>Focus</dt><dd>Criminal and civil litigation</dd></div>
         <div><dt>Based in</dt><dd>Glen Marais, Kempton Park</dd></div>
         <div><dt>Serving</dt><dd>Gauteng and nationwide</dd></div>
+        <div><dt>Registered with</dt><dd>Legal Practice Council, firm no. 76233</dd></div>
+        <!-- Fidelity Fund Certificate is issued per calendar year: replace with the new certificate number each January -->
+        <div><dt>Fidelity Fund Certificate</dt><dd>2026, no. FFC99284/2026</dd></div>
       </dl>
       <a class="btn gold" href="#contact">Book a consultation</a>
     </div>
@@ -340,6 +345,7 @@ footer{background:var(--deep);color:#c8d1e6;font-size:14.5px}
       <p class="kick">Questions</p>
       <h2>What people ask <em>first.</em></h2>
       <details open><summary>I have been arrested. What should I do?</summary><p>Stay calm and use your right to remain silent until you have spoken to an attorney. Ask to contact us, and do not sign any statement you do not understand. We can assist with bail applications and appear on your behalf.</p></details>
+      <details><summary>Is your attorney registered?</summary><p>Yes. Kanku Benjamin Tshishiku is an attorney registered with the Legal Practice Council, the body that regulates all attorneys and advocates in South Africa and replaced the provincial law societies. Tshishiku Attorneys Inc. is registered with the Council in Gauteng as firm number 76233. He also holds a Fidelity Fund Certificate for 2026 (FFC99284/2026), which every attorney practising for their own account must hold, so money held in trust for you is backed by the Legal Practitioners' Fidelity Fund.</p></details>
       <details><summary>What happens at the first consultation?</summary><p>We listen to your account, look at any documents you have and explain where you stand. You leave knowing your options, the next steps and what they will cost.</p></details>
       <details><summary>Which documents should I bring?</summary><p>Your ID, any court papers, charge sheets, summonses, contracts, letters of dismissal, payslips or correspondence linked to the matter. If you are unsure, bring everything and we will sort through it with you.</p></details>
       <details><summary>Can I get help if I cannot afford a lawyer?</summary><p>Speak to us. We believe justice should not depend on means, and we will discuss fee arrangements openly. Where Legal Aid South Africa is a better fit, we will tell you so.</p></details>
@@ -416,7 +422,7 @@ footer{background:var(--deep);color:#c8d1e6;font-size:14.5px}
     <div><h4>Practice</h4><a href="#practice">Criminal litigation</a><a href="#practice">Civil litigation</a><a href="#practice">Labour law</a><a href="#practice">Family law</a></div>
     <div><h4>Contact</h4><p>57 Veld Street<br>Glen Marais, Kempton Park</p><a href="mailto:info@tshishikuattorneys.co.za" style="overflow-wrap:anywhere">info@tshishikuattorneys.co.za</a><span data-phone-foot></span></div>
   </div>
-  <div class="legal"><span>© <span id="yr"></span> Tshishiku Attorneys Inc. All rights reserved.</span><span>Information on this site is general and is not legal advice. <a href="privacy.html">Privacy policy</a></span></div>
+  <div class="legal"><span>© <span id="yr"></span> Tshishiku Attorneys Inc. All rights reserved.</span><span>LPC firm no. 76233 · Information on this site is general and is not legal advice. <a href="privacy.html">Privacy policy</a></span></div>
 </footer>
 <a class="fab" data-wa data-fab href="#contact" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 1.7 1.8 3.4 3.6 4.2l1.2-1 1.7.8-.3 1.5c-3.3.1-6.3-2.9-6.4-6.2l1.5-.3.8 1.7z"/></svg>WhatsApp us</a>
 
