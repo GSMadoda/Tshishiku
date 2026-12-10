@@ -1,7 +1,9 @@
 // Visitor analytics (Umami Cloud: cookieless, no personal data). Shared by every page.
 //
 // ON since 2026-12-10. Website ID from the Umami Cloud account. Clearing UMAMI_ID switches
-// analytics off; if you do, also update section 8 of privacy.html and the cookie notice.
+// analytics off; if you do, also update sections 4 and 8 of privacy.html.
+// Umami is cookieless, which is why the site needs no cookie banner. Adding anything that sets
+// cookies or identifies visitors (e.g. Google Analytics, Meta Pixel) needs a consent banner first.
 //
 // Button clicks are counted through data-umami-event="..." attributes in the HTML.
 // Never send names, phone numbers or message text to analytics.
