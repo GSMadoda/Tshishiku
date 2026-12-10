@@ -227,7 +227,7 @@ footer{background:var(--deep);color:#c8d1e6;font-size:14.5px}
       <a href="articles/">Articles</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="btn gold" href="#contact">Book a consultation</a>
+    <a class="btn gold" href="#contact" data-umami-event="Book button (menu bar)">Book a consultation</a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
 </header>
@@ -241,8 +241,8 @@ footer{background:var(--deep);color:#c8d1e6;font-size:14.5px}
       <p class="lead">Justice should never be a privilege reserved for those who can afford it. Principled, fearless representation for ordinary South Africans.</p>
       <div class="cta">
         <a class="btn gold" href="#contact">Book a consultation</a>
-        <a class="btn ghost" data-tel href="#contact">Call us</a>
-        <a class="btn ghost" data-wa href="#contact">WhatsApp</a>
+        <a class="btn ghost" data-umami-event="Call click" data-tel href="#contact">Call us</a>
+        <a class="btn ghost" data-umami-event="WhatsApp click" data-wa href="#contact">WhatsApp</a>
         <a class="btn ghost" data-mail-only href="mailto:info@tshishikuattorneys.co.za">Email us</a>
       </div>
       <p class="where">57 Veld Street, Glen Marais, Kempton Park<br><span class="trust">Registered with the Legal Practice Council · Fidelity Fund Certificate holder</span></p>
@@ -382,7 +382,7 @@ footer{background:var(--deep);color:#c8d1e6;font-size:14.5px}
     <img src="assets/contact.jpg" alt="The director standing with his gown over his arm">
     <div class="card">
       <b>Visit the office</b>
-      <p>57 Veld Street, Glen Marais, Kempton Park · <a href="https://www.google.com/maps/search/?api=1&amp;query=57+Veld+Street%2C+Glen+Marais%2C+Kempton+Park" target="_blank" rel="noopener">Get directions</a></p>
+      <p>57 Veld Street, Glen Marais, Kempton Park · <a href="https://www.google.com/maps/search/?api=1&amp;query=57+Veld+Street%2C+Glen+Marais%2C+Kempton+Park" target="_blank" rel="noopener" data-umami-event="Directions click">Get directions</a></p>
       <p style="margin-top:8px"><a href="mailto:info@tshishikuattorneys.co.za">info@tshishikuattorneys.co.za</a><span data-phone-line></span></p>
     </div>
   </div>
@@ -424,7 +424,7 @@ footer{background:var(--deep);color:#c8d1e6;font-size:14.5px}
   </div>
   <div class="legal"><span>© <span id="yr"></span> Tshishiku Attorneys Inc. All rights reserved.</span><span>LPC firm no. 76233 · Information on this site is general and is not legal advice. <a href="privacy.html">Privacy policy</a></span></div>
 </footer>
-<a class="fab" data-wa data-fab href="#contact" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 1.7 1.8 3.4 3.6 4.2l1.2-1 1.7.8-.3 1.5c-3.3.1-6.3-2.9-6.4-6.2l1.5-.3.8 1.7z"/></svg>WhatsApp us</a>
+<a class="fab" data-umami-event="WhatsApp click" data-wa data-fab href="#contact" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 1.7 1.8 3.4 3.6 4.2l1.2-1 1.7.8-.3 1.5c-3.3.1-6.3-2.9-6.4-6.2l1.5-.3.8 1.7z"/></svg>WhatsApp us</a>
 
 <script>
 {
@@ -482,6 +482,7 @@ form.addEventListener('submit',e=>{
  const text=booking();if(!text)return;
  if(!wa){location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent('Consultation request: '+g('f-type').value)}&body=${encodeURIComponent(text)}`;return}
  const url=`https://wa.me/${wa}?text=${encodeURIComponent(text)}`;
+ window.trackEvent('Booking sent (WhatsApp)',{matter:g('f-type').value,format:g('f-mode').value});
  if(!window.open(url,'_blank','noopener'))location.href=url;
  note.className='note ok';
  note.textContent='WhatsApp should now open with your booking request typed in. Press send to deliver it, and we will confirm your appointment.';
@@ -491,10 +492,12 @@ const fab=document.querySelector('[data-fab]');
 if(fab&&'IntersectionObserver' in window)new IntersectionObserver(([en])=>fab.classList.toggle('off',en.isIntersecting),{threshold:.15}).observe(form);
 g('viaEmail').addEventListener('click',()=>{
  const text=booking();if(!text)return;
+ window.trackEvent('Booking sent (email)',{matter:g('f-type').value});
  location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent('Consultation request: '+g('f-type').value)}&body=${encodeURIComponent(text)}`;
  note.className='note ok';
  note.textContent=`Your email app should now open with your request ready to send. If it doesn't, email ${CONFIG.email} directly.`;
 });
 }
 </script>
+<script src="assets/analytics.js"></script>
 <script src="assets/cookie-notice.js" data-privacy="privacy.html" defer></script>
