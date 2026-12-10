@@ -27,7 +27,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(7,14,32,.96);backdrop-fi
 .nav nav a:hover,.nav nav a[aria-current]{color:#fff}
 .nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 .menu{display:none;margin-left:auto;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;height:42px;padding:0 14px;font:600 14px Manrope,sans-serif;border-radius:2px}
-@media(max-width:1020px){.nav nav{display:none}.nav .btn{display:none}.menu{display:block}.nav nav.open{display:flex;position:absolute;left:0;right:0;top:76px;flex-direction:column;gap:0;background:var(--deep);padding:8px max(5vw,16px) 20px}.nav nav.open a{padding:12px 0;border-bottom:1px solid #1c2a4f;font-size:16px}}
+@media(max-width:1020px){.nav nav{display:none}.nav .btn{display:none}.menu{display:block}.nav nav.open{display:flex;position:absolute;left:0;right:0;top:76px;flex-direction:column;gap:0;background:var(--deep);padding:8px max(5vw,16px) 20px}.nav nav.open a{padding:12px 0;border-bottom:0;font-size:18px}}
 
 /* listing */
 .list-head{border-bottom:1px solid var(--line)}
