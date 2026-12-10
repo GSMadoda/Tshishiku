@@ -1,0 +1,415 @@
+<title>Tshishiku Attorneys Inc.</title>
+<meta name="claude:search" content="The website of a South African law firm offering criminal, civil, labour, family, estates and immigration representation. Visitors read about the firm and its director, see practice areas, read answers to common questions and send an enquiry. Navy and gold with studio portraits of the attorney in court dress, like a premium law-firm homepage.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Tshishiku Attorneys Inc. Principled, fearless legal representation in Gauteng and nationwide. Criminal and civil litigation, labour, family, deceased estates and immigration law.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, a premium law-firm website, formal and calm
+   IDEA the firm's own social kit: studio portraits on deep navy, Cormorant titles with a soft-blue italic turn
+   PICTURE the director in court dress, cut out on the navy gradient, filling the hero's right side
+   COLOUR deep navy ground, white ink, gold for actions, periwinkle blue for the italic voice; light sections on warm white
+   TYPE Cormorant Garamond + Manrope
+   LAYOUT laptop: hero text left, portrait right to the edge; phone: text, then portrait cropped below */
+:root{color-scheme:light;--navy:#0b1633;--deep:#070e20;--blue:#1b3a78;--peri:#9db0e0;--gold:#c9a45c;--gold2:#b48f45;--paper:#faf7f2;--card:#ffffff;--ink:#0d1f3d;--mute:#4c5873;--line:#e4dfd5}
+:root[data-theme=dark]{--paper:#0a1229;--card:#101b38;--ink:#eef1f8;--mute:#aab4cc;--line:#22305a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--paper:#0a1229;--card:#101b38;--ink:#eef1f8;--mute:#aab4cc;--line:#22305a}}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--deep);z-index:60}
+a{color:inherit}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;margin:0}
+h2{font-size:clamp(34px,4.4vw,52px)}
+h2 em,h1 em{font-style:italic;font-weight:500;color:var(--peri)}
+.light h2 em{color:var(--blue)}
+:root[data-theme=dark] .light h2 em{color:var(--peri)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .light h2 em{color:var(--peri)}}
+h3{font-size:26px}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.dark{background:var(--navy);color:#fff}
+.kick{color:var(--gold);font-weight:600;font-size:15px;margin-bottom:14px}
+.lead{font-size:18px;color:var(--mute);max-width:60ch}
+.dark .lead{color:#c8d1e6}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:2px;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:inherit;transition:background .2s,color .2s,border-color .2s}
+.btn.gold{background:var(--gold);color:var(--deep)}
+.btn.gold:hover{background:#d8b56d}
+.btn.ghost{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
+.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.btn.line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(7,14,32,.96);backdrop-filter:blur(8px);color:#fff;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:28px;height:76px}
+.nav .brand img{height:52px;width:auto}
+.nav nav{display:flex;gap:26px;margin-left:auto;font-size:14.5px;font-weight:500}
+.nav nav a{text-decoration:none;color:#d7deee}
+.nav nav a:hover{color:#fff}
+.nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+.menu{display:none;margin-left:auto;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;height:42px;padding:0 14px;font:600 14px Manrope,sans-serif;border-radius:2px}
+@media(max-width:940px){.nav nav{display:none}.nav .btn{display:none}.menu{display:block}.nav nav.open{display:flex;position:absolute;left:0;right:0;top:76px;flex-direction:column;gap:0;background:var(--deep);padding:8px max(5vw,16px) 20px}.nav nav.open a{padding:12px 0;border-bottom:1px solid #1c2a4f;font-size:16px}}
+/* hero */
+.hero{background:radial-gradient(120% 90% at 85% 10%,#1d3f84 0%,#10224d 45%,#070e20 100%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{max-width:none;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:end;min-height:min(86svh,760px)}
+.hero .txt{padding:clamp(56px,8vw,110px) 0 clamp(56px,7vw,96px)}
+.hero h1{font-size:clamp(44px,6.2vw,80px);line-height:1;margin-bottom:24px}
+.hero .lead{margin-bottom:34px;color:#c8d1e6;max-width:44ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero figure{margin:0;align-self:stretch;position:relative}
+.hero figure img{position:absolute;bottom:0;right:0;height:100%;width:auto;max-width:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%);mask-image:linear-gradient(90deg,transparent 0,#000 18%)}
+.where{margin-top:30px;font-size:14px;color:#9fb0d6}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;min-height:0}.hero .txt{padding-bottom:8px}.hero figure{height:min(110vw,520px)}.hero figure img{right:50%;transform:translateX(50%);-webkit-mask-image:linear-gradient(180deg,#000 75%,transparent);mask-image:linear-gradient(180deg,#000 80%,transparent)}}
+/* proof strip */
+.strip{background:var(--card);border-bottom:1px solid var(--line);padding-block:30px;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;text-align:center}
+.strip b{display:block;font:600 30px/1.1 "Cormorant Garamond",serif}
+.strip span{font-size:14px;color:var(--mute)}
+@media(max-width:640px){.strip .wrap{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
+/* story */
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.story p+p{margin-top:16px}
+.story .body{font-size:17px;color:var(--mute);margin-top:22px}
+.story blockquote{margin:28px 0 30px;padding-left:20px;border-left:2px solid var(--gold);font:italic 500 24px/1.3 "Cormorant Garamond",serif;color:var(--ink)}
+.collage{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:min(620px,120vw)}
+.collage img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;background:#e9e9e9}
+.collage img:first-child{grid-row:1/3}
+@media(max-width:860px){.story .wrap{grid-template-columns:1fr}}
+/* practice */
+.areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
+.area{background:var(--card);border:1px solid var(--line);padding:30px 28px 28px;display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;transition:border-color .2s,transform .2s}
+.area:hover{border-color:var(--gold);transform:translateY(-2px)}
+.area .ic{width:46px;height:46px;border-radius:50%;background:var(--navy);display:grid;place-items:center;color:var(--gold)}
+.area .ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.area p{color:var(--mute);font-size:15.5px}
+.area ul{margin:4px 0 0;padding:0;list-style:none;font-size:14.5px;color:var(--ink)}
+.area li{padding:6px 0;border-top:1px solid var(--line)}
+.area a{margin-top:auto;padding-top:10px;font-weight:700;font-size:14px;color:var(--gold2);text-decoration:none}
+@media(max-width:960px){.areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.areas{grid-template-columns:1fr}}
+/* values */
+.values{background:radial-gradient(90% 120% at 100% 0%,#1b3a78 0%,#0b1633 55%,#070e20 100%)}
+.values .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,72px);align-items:end}
+.vals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 36px;margin-top:40px}
+.vals div{border-top:1px solid rgba(255,255,255,.25);padding-top:18px}
+.vals h3{font-size:28px;margin-bottom:8px}
+.vals p{color:#c8d1e6;font-size:15.5px}
+.values figure{margin:0 0 calc(-1*clamp(56px,8vw,112px));align-self:end}
+.values figure img{width:100%;max-height:640px;object-fit:contain;object-position:bottom;-webkit-mask-image:radial-gradient(closest-side,#000 72%,transparent);mask-image:radial-gradient(closest-side,#000 72%,transparent)}
+@media(max-width:820px){.values .wrap{grid-template-columns:1fr}.values figure{max-width:420px;margin-inline:auto}}
+/* attorney */
+.att .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.att .photo{background:#e8e8e8;aspect-ratio:4/5;overflow:hidden}
+.att .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 8%}
+.att h2{margin-bottom:6px}
+.role{color:var(--gold2);font-weight:600;margin-bottom:22px}
+.facts{margin:26px 0 32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--line)}
+.facts div{padding:16px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:13px;color:var(--mute);font-weight:600}
+.facts dd{margin:2px 0 0;font-weight:600}
+@media(max-width:820px){.att .wrap{grid-template-columns:1fr}.att .photo{max-width:460px}}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:44px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);padding:28px 24px}
+.step b{display:block;font:500 48px/1 "Cormorant Garamond",serif;color:var(--gold2);margin-bottom:14px}
+.step h3{font-size:24px;margin-bottom:8px}
+.step p{color:var(--mute);font-size:15px}
+@media(max-width:960px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,80px);align-items:start}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line);margin-top:34px}
+summary{list-style:none;cursor:pointer;padding:20px 40px 20px 0;font-weight:600;font-size:17px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:14px;font:400 28px/1 "Cormorant Garamond",serif;color:var(--gold2);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 22px;color:var(--mute);max-width:62ch}
+.rights{background:var(--navy);color:#fff;padding:34px 30px;position:sticky;top:100px}
+.rights h3{font-size:30px;margin-bottom:6px}
+.rights>p{color:#c8d1e6;font-size:15px;margin-bottom:10px}
+.right{border-top:1px solid #24345e;padding:16px 0}
+.right b{font:italic 500 30px/1 "Cormorant Garamond",serif;color:var(--peri);display:block;margin-bottom:6px}
+.right span{font-size:15px;color:#e5eaf5}
+.rights small{display:block;color:#8d9ac0;font-size:13px;margin-top:8px}
+@media(max-width:860px){.faq .wrap{grid-template-columns:1fr}.rights{position:static}}
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--card)}
+.contact .pic{position:relative;background:#e9e9e9;min-height:520px}
+.contact .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.contact .pic .card{position:absolute;left:max(5vw,16px);bottom:28px;right:28px;max-width:380px;background:var(--navy);color:#fff;padding:22px 24px}
+.card b{font:600 24px/1.1 "Cormorant Garamond",serif;display:block;margin-bottom:8px}
+.card p{font-size:14.5px;color:#c8d1e6}
+.card a{color:var(--gold);font-weight:600}
+.contact form{padding:clamp(48px,6vw,88px) max(5vw,16px) clamp(48px,6vw,88px) clamp(28px,5vw,72px);max-width:680px}
+.contact h2{margin-bottom:10px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:28px}
+.fgrid .full{grid-column:1/-1}
+label{display:block;font-size:13.5px;font-weight:600;margin-bottom:6px}
+input,select,textarea{width:100%;font:16px Manrope,sans-serif;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:2px;padding:12px 14px;min-height:48px}
+textarea{min-height:120px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--mute);font-weight:500}
+.chk input{width:18px;min-height:18px;height:18px;margin-top:2px;flex:none;accent-color:var(--gold2)}
+.form-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;align-items:center}
+.note{margin-top:16px;font-size:14px;color:var(--mute)}
+.note.ok{color:var(--ink);background:color-mix(in srgb,var(--gold) 18%,transparent);padding:14px 16px;border-left:2px solid var(--gold)}
+@media(max-width:860px){.contact{grid-template-columns:1fr}.contact .pic{min-height:440px}.contact form{padding-left:max(5vw,16px)}}
+@media(max-width:520px){.fgrid{grid-template-columns:1fr}}
+/* footer */
+footer{background:var(--deep);color:#c8d1e6;font-size:14.5px}
+.foot{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:36px}
+.foot img{height:64px;width:auto;margin-bottom:18px}
+.foot h4{color:#fff;font-size:14px;margin:0 0 12px}
+.foot a{display:block;text-decoration:none;padding:4px 0}
+.foot a:hover{color:#fff}
+.legal{max-width:1240px;margin:44px auto 0;padding-top:22px;border-top:1px solid #1a2647;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:#8d9ac0}
+@media(max-width:860px){.foot{grid-template-columns:repeat(2,minmax(0,1fr))}.foot>div:first-child{grid-column:1/-1}}
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;background:#25d366;color:#05301a;font-weight:700;font-size:14px;text-decoration:none;padding:12px 18px;border-radius:30px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="#top" aria-label="Tshishiku Attorneys Inc. home"><img src="assets/logo-white.png" alt="Tshishiku Attorneys Inc." width="93" height="52"></a>
+    <nav id="menu">
+      <a href="#practice">Practice areas</a>
+      <a href="#about">About</a>
+      <a href="#attorney">Our attorney</a>
+      <a href="#process">How it works</a>
+      <a href="#faq">FAQs</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn gold" href="#contact">Book a consultation</a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap" style="padding-left:max(5vw,16px,calc((100vw - 1240px)/2));padding-right:0">
+    <div class="txt">
+      <p class="kick">Civil and criminal litigation · Gauteng and nationwide</p>
+      <h1>Where your rights matter. <em>Your voice is heard.</em></h1>
+      <p class="lead">Justice should never be a privilege reserved for those who can afford it. Principled, fearless representation for ordinary South Africans.</p>
+      <div class="cta">
+        <a class="btn gold" href="#contact">Book a consultation</a>
+        <a class="btn ghost" data-tel href="#contact">Call us</a>
+        <a class="btn ghost" data-wa href="#contact">WhatsApp</a>
+        <a class="btn ghost" data-mail-only href="mailto:info@tshishikuattorneys.co.za">Email us</a>
+      </div>
+      <p class="where">57 Veld Street, Glen Marais, Kempton Park</p>
+    </div>
+    <figure><img src="assets/hero.jpg" alt="Kanku Benjamin Tshishiku in court dress" width="1100" height="1136"></figure>
+  </div>
+</section>
+
+<section class="strip" aria-label="What we stand for">
+  <div class="wrap">
+    <div><b>Integrity</b><span>in every matter</span></div>
+    <div><b>Excellence</b><span>in every filing</span></div>
+    <div><b>Justice</b><span>for every person</span></div>
+    <div><b>Every court</b><span>Magistrate and High Court</span></div>
+  </div>
+</section>
+
+<section class="band light story" id="about">
+  <div class="wrap">
+    <div>
+      <p class="kick">Our story</p>
+      <h2>Born from a belief that the law should <em>reach everyone.</em></h2>
+      <div class="body">
+        <p>Many people are victims of injustice, exploitation and unlawful conduct, yet lack the means to stand up for their rights. Tshishiku Attorneys Inc. exists to bridge that gap: a voice for the voiceless, an advocate for the marginalised, and a source of hope for those who have lost faith in the system.</p>
+        <p>Behind every matter is a person, a family and a story. We meet each one with compassion, respect, integrity and dedication.</p>
+      </div>
+      <blockquote>Where your rights matter, your voice is heard, and justice is pursued.</blockquote>
+      <a class="btn line" href="#attorney">Meet our attorney</a>
+    </div>
+    <div class="collage">
+      <img src="assets/story-main.jpg" alt="Kanku Benjamin Tshishiku, smiling, arms folded" loading="lazy">
+      <img src="assets/story-2.jpg" alt="The director in court gown" loading="lazy">
+      <img src="assets/story-3.jpg" alt="The director seated in a dark suit" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="band light" id="practice" style="background:color-mix(in srgb,var(--paper) 70%,var(--line))">
+  <div class="wrap">
+    <p class="kick">Practice areas</p>
+    <h2>Representation where it <em>matters most.</em></h2>
+    <div class="areas" id="areas"></div>
+  </div>
+</section>
+
+<section class="band dark values" id="values">
+  <div class="wrap">
+    <div>
+      <p class="kick">What we stand for</p>
+      <h2>Prepared. Precise. <em>Persistent.</em></h2>
+      <div class="vals">
+        <div><h3>Integrity</h3><p>Honest advice, clear fees and no false promises about outcomes.</p></div>
+        <div><h3>Excellence</h3><p>Thorough preparation for every hearing, every filing and every client.</p></div>
+        <div><h3>Justice</h3><p>Access to legal guidance for everyone, whatever their means.</p></div>
+        <div><h3>Compassion</h3><p>Respect for the person behind every case, from first call to final order.</p></div>
+      </div>
+    </div>
+    <figure><img src="assets/values.jpg" alt="The director seated, hands steepled" loading="lazy" width="900" height="1477"></figure>
+  </div>
+</section>
+
+<section class="band light att" id="attorney">
+  <div class="wrap">
+    <div class="photo"><img src="assets/attorney.jpg" alt="Kanku Benjamin Tshishiku in court gown" loading="lazy"></div>
+    <div>
+      <p class="kick">Our attorney</p>
+      <h2>Kanku Benjamin Tshishiku</h2>
+      <p class="role">Director, Tshishiku Attorneys Inc.</p>
+      <p class="lead">Kanku founded the firm on a simple conviction: justice is a right, not a privilege. He represents individuals, families and businesses in criminal and civil matters, and personally oversees every brief so that clients always know who is fighting for them.</p>
+      <dl class="facts">
+        <div><dt>Courts</dt><dd>Magistrate Court and High Court</dd></div>
+        <div><dt>Focus</dt><dd>Criminal and civil litigation</dd></div>
+        <div><dt>Based in</dt><dd>Glen Marais, Kempton Park</dd></div>
+        <div><dt>Serving</dt><dd>Gauteng and nationwide</dd></div>
+      </dl>
+      <a class="btn gold" href="#contact">Book a consultation</a>
+    </div>
+  </div>
+</section>
+
+<section class="band light" id="process" style="background:color-mix(in srgb,var(--paper) 70%,var(--line))">
+  <div class="wrap">
+    <p class="kick">How it works</p>
+    <h2>From first call to <em>resolution.</em></h2>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Reach out</h3><p>Send an enquiry, email us or call. Tell us briefly what happened.</p></div>
+      <div class="step"><b>2</b><h3>Consultation</h3><p>We listen, review your documents and explain your rights and options in plain language.</p></div>
+      <div class="step"><b>3</b><h3>Your plan</h3><p>A clear strategy, the likely timeline and what it will cost, agreed before work starts.</p></div>
+      <div class="step"><b>4</b><h3>We act</h3><p>We stand beside you in negotiation and in court, and keep you informed at every step.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band light faq" id="faq">
+  <div class="wrap">
+    <div>
+      <p class="kick">Questions</p>
+      <h2>What people ask <em>first.</em></h2>
+      <details open><summary>I have been arrested. What should I do?</summary><p>Stay calm and use your right to remain silent until you have spoken to an attorney. Ask to contact us, and do not sign any statement you do not understand. We can assist with bail applications and appear on your behalf.</p></details>
+      <details><summary>What happens at the first consultation?</summary><p>We listen to your account, look at any documents you have and explain where you stand. You leave knowing your options, the next steps and what they will cost.</p></details>
+      <details><summary>Which documents should I bring?</summary><p>Your ID, any court papers, charge sheets, summonses, contracts, letters of dismissal, payslips or correspondence linked to the matter. If you are unsure, bring everything and we will sort through it with you.</p></details>
+      <details><summary>Can I get help if I cannot afford a lawyer?</summary><p>Speak to us. We believe justice should not depend on means, and we will discuss fee arrangements openly. Where Legal Aid South Africa is a better fit, we will tell you so.</p></details>
+      <details><summary>Do you work outside Gauteng?</summary><p>Yes. We are based in Kempton Park and appear in Magistrate and High Courts in Gauteng, and take on matters nationwide.</p></details>
+      <details><summary>Is my information kept confidential?</summary><p>Always. Everything you tell us is protected by attorney and client privilege, and we handle your personal information in line with the Protection of Personal Information Act (POPIA).</p></details>
+    </div>
+    <aside class="rights" aria-label="Know your rights">
+      <h3>Know your rights</h3>
+      <p>The Constitution of South Africa protects you if you are arrested or detained.</p>
+      <div class="right"><b>35(1)(a)</b><span>If you are arrested, you have the right to remain silent.</span></div>
+      <div class="right"><b>35(1)(d)</b><span>You must be brought before a court within 48 hours of arrest.</span></div>
+      <div class="right"><b>35(2)(b)</b><span>If you are detained, you may choose and consult a lawyer.</span></div>
+      <small>General information only, not legal advice on your matter.</small>
+    </aside>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="pic">
+    <img src="assets/contact.jpg" alt="The director standing with his gown over his arm">
+    <div class="card">
+      <b>Visit the office</b>
+      <p>57 Veld Street, Glen Marais, Kempton Park</p>
+      <p style="margin-top:8px"><a href="mailto:info@tshishikuattorneys.co.za">info@tshishikuattorneys.co.za</a><span data-phone-line></span></p>
+    </div>
+  </div>
+  <form id="enquiry" novalidate>
+    <p class="kick">Free first conversation</p>
+    <h2>Tell us what <em>happened.</em></h2>
+    <p class="lead" style="font-size:16px">Send a short description and we will contact you to arrange a consultation.</p>
+    <div class="fgrid">
+      <div><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div><label for="f-phone">Phone or WhatsApp</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+      <div class="full"><label for="f-email">Email (optional)</label><input id="f-email" name="email" type="email" autocomplete="email"></div>
+      <div class="full"><label for="f-type">Type of matter</label>
+        <select id="f-type" name="type"><option>Criminal matter</option><option>Civil dispute</option><option>Labour or dismissal</option><option>Family or divorce</option><option>Deceased estate</option><option>Immigration</option><option>Something else</option></select></div>
+      <div class="full"><label for="f-msg">What happened?</label><textarea id="f-msg" name="message" required placeholder="A few lines is enough. Please don't include sensitive documents here."></textarea></div>
+      <label class="chk full" for="f-popia"><input id="f-popia" type="checkbox" required> I agree that Tshishiku Attorneys Inc. may use these details to respond to my enquiry, in line with POPIA.</label>
+    </div>
+    <div class="form-actions">
+      <button class="btn gold" type="submit">Send enquiry</button>
+      <a class="btn line" data-wa href="#contact">WhatsApp instead</a>
+    </div>
+    <p class="note" id="note" role="status" hidden></p>
+  </form>
+</section>
+</main>
+
+<footer class="band" style="padding-block:64px 32px">
+  <div class="wrap foot">
+    <div>
+      <img src="assets/logo-white.png" alt="Tshishiku Attorneys Inc." width="114" height="64">
+      <p style="max-width:34ch">Where your rights matter, your voice is heard, and justice is pursued.</p>
+    </div>
+    <div><h4>Explore</h4><a href="#practice">Practice areas</a><a href="#about">About the firm</a><a href="#attorney">Our attorney</a><a href="#faq">FAQs</a></div>
+    <div><h4>Practice</h4><a href="#practice">Criminal litigation</a><a href="#practice">Civil litigation</a><a href="#practice">Labour law</a><a href="#practice">Family law</a></div>
+    <div><h4>Contact</h4><p>57 Veld Street<br>Glen Marais, Kempton Park</p><a href="mailto:info@tshishikuattorneys.co.za" style="overflow-wrap:anywhere">info@tshishikuattorneys.co.za</a><span data-phone-foot></span></div>
+  </div>
+  <div class="legal"><span>© <span id="yr"></span> Tshishiku Attorneys Inc. All rights reserved.</span><span>Information on this site is general and is not legal advice. Personal information is processed in line with POPIA.</span></div>
+</footer>
+<a class="fab" data-wa data-fab href="#contact" hidden>WhatsApp us</a>
+
+<script>
+{
+/* Contact numbers: fill these in and every Call / WhatsApp button appears. Use international format for WhatsApp, e.g. 27821234567 */
+const CONFIG={phone:'',whatsapp:'',email:'info@tshishikuattorneys.co.za'};
+
+const icons={
+  crim:'<path d="M12 3v18M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0zM8 21h8"/>',
+  civ:'<path d="M14 4l6 6M11 7l6 6M4 20l8-8M13 3l8 8-3 3-8-8z"/>',
+  lab:'<rect x="3" y="7" width="18" height="13" rx="1"/><path d="M8 7V4h8v3M3 12h18"/>',
+  fam:'<circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M2 20c0-3.5 2.7-6 6-6s6 2.5 6 6M13.5 20c.2-2.6 1.7-4.6 3.5-4.6s3.3 2 3.5 4.6"/>',
+  est:'<path d="M6 3h9l4 4v14H6zM15 3v4h4M9 12h7M9 16h7"/>',
+  imm:'<rect x="5" y="3" width="14" height="18" rx="1.5"/><circle cx="12" cy="10" r="3"/><path d="M9 16h6"/>'
+};
+const areas=[
+  ['crim','Criminal litigation','Defence from the moment of arrest to the final verdict.',['Bail applications','Unlawful arrest and detention','Trials and appeals']],
+  ['civ','Civil litigation','Firm, prepared representation in disputes in the Magistrate and High Court.',['Contract disputes','Debt recovery and defence','Road Accident Fund claims']],
+  ['lab','Labour law','Protecting employees and employers when the workplace relationship breaks down.',['Unfair dismissal','CCMA and Bargaining Council','Workplace disputes']],
+  ['fam','Family law and divorce','Sensitive matters handled with care, discretion and resolve.',['Divorce','Custody and care','Maintenance']],
+  ['est','Deceased estates','Guiding families through the estate after a loved one passes.',['Reporting the estate','Administration','Final distribution']],
+  ['imm','Immigration law','Clear guidance through permits, visas and appeals.',['Permits and visas','Status applications','Appeals and reviews']]
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('areas').innerHTML=areas.map(([k,t,d,l])=>`<article class="area"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[k]}</svg></span><h3>${esc(t)}</h3><p>${esc(d)}</p><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a href="#contact" data-type="${esc(t)}">Discuss your matter →</a></article>`).join('');
+
+const tel=CONFIG.phone.replace(/[^\d+]/g,''),wa=CONFIG.whatsapp.replace(/\D/g,'');
+document.querySelectorAll('[data-tel]').forEach(a=>{if(tel){a.href='tel:'+tel;a.textContent='Call '+CONFIG.phone}else a.hidden=true});
+document.querySelectorAll('[data-wa]').forEach(a=>{if(wa){a.href='https://wa.me/'+wa;a.target='_blank';a.rel='noopener';a.hidden=false}else a.hidden=true});
+document.querySelectorAll('[data-mail-only]').forEach(a=>{if(tel&&wa)a.hidden=true});
+if(tel){document.querySelectorAll('[data-phone-line]').forEach(s=>s.textContent=' · '+CONFIG.phone);document.querySelectorAll('[data-phone-foot]').forEach(s=>{const a=document.createElement('a');a.href='tel:'+tel;a.textContent=CONFIG.phone;s.appendChild(a)})}
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+const btn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
+btn.addEventListener('click',()=>{const o=menu.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+menu.addEventListener('click',e=>{if(e.target.tagName==='A'){menu.classList.remove('open');btn.setAttribute('aria-expanded',false)}});
+
+const map={'Criminal litigation':'Criminal matter','Civil litigation':'Civil dispute','Labour law':'Labour or dismissal','Family law and divorce':'Family or divorce','Deceased estates':'Deceased estate','Immigration law':'Immigration'};
+document.getElementById('areas').addEventListener('click',e=>{const a=e.target.closest('[data-type]');if(a)document.getElementById('f-type').value=map[a.dataset.type]||'Something else'});
+
+const form=document.getElementById('enquiry'),note=document.getElementById('note');
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const g=id=>document.getElementById(id);
+  const miss=['f-name','f-phone','f-msg'].filter(id=>!g(id).value.trim());
+  note.hidden=false;note.className='note';
+  if(miss.length){note.textContent='Please add your name, a contact number and a short description.';g(miss[0]).focus();return}
+  if(!g('f-popia').checked){note.textContent='Please tick the consent box so we may respond to you.';g('f-popia').focus();return}
+  const body=`Name: ${g('f-name').value}\nPhone/WhatsApp: ${g('f-phone').value}\nEmail: ${g('f-email').value}\nMatter: ${g('f-type').value}\n\n${g('f-msg').value}`;
+  const href=`mailto:${CONFIG.email}?subject=${encodeURIComponent('Website enquiry: '+g('f-type').value)}&body=${encodeURIComponent(body)}`;
+  location.href=href;
+  note.className='note ok';
+  note.textContent=`Your email app should now open with your enquiry ready to send. If it doesn't, email ${CONFIG.email} directly.`;
+});
+}
+</script>
