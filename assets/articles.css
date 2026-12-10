@@ -23,7 +23,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(7,14,32,.96);backdrop-fi
 .nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:28px;height:76px}
 .nav .brand img{height:52px;width:auto}
 .nav nav{display:flex;gap:24px;margin-left:auto;font-size:14.5px;font-weight:500}
-.nav nav a{text-decoration:none;color:#d7deee}
+.nav nav a{text-decoration:none;color:#d7deee;font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:15px}
 .nav nav a:hover,.nav nav a[aria-current]{color:#fff}
 .nav .btn{min-height:42px;padding:0 18px;font-size:14px}
 .menu{display:none;margin-left:auto;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;height:42px;padding:0 14px;font:600 14px Manrope,sans-serif;border-radius:2px}
