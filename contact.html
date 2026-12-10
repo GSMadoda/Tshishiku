@@ -176,6 +176,7 @@ footer{background:var(--navy-2);color:rgba(240,238,237,.78)}
 .foot a:hover{color:#fff}
 .foot p{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:600;font-size:18px;line-height:1.55}
 .legal a{color:inherit}
+footer::after{content:"";display:block;height:clamp(56px,7vw,96px);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='240' viewBox='0 0 120 240'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23E2C88E'/%3E%3Cstop offset='1' stop-color='%23A9853F'/%3E%3C/linearGradient%3E%3ClinearGradient id='b' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%233A5A9A'/%3E%3Cstop offset='1' stop-color='%2317295A'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='120' height='240' fill='%230A1430'/%3E%3Cg fill='url%28%23g%29'%3E%3Cpolygon points='4,0 56,0 56,150 30,176 4,150'/%3E%3Cpolygon points='4,-240 56,-240 56,-90 30,-64 4,-90'/%3E%3C/g%3E%3Cg fill='url%28%23b%29'%3E%3Cpolygon points='64,120 116,120 116,270 90,296 64,270'/%3E%3Cpolygon points='64,-120 116,-120 116,30 90,56 64,30'/%3E%3C/g%3E%3C/svg%3E");background-size:clamp(28px,3.5vw,48px) auto;background-repeat:repeat}
 .legal .social{order:-1;flex-basis:100%;justify-content:flex-end;margin:0 0 4px}
 .legal{align-items:center}
 .social{display:flex;gap:10px;margin-top:18px}
@@ -261,7 +262,7 @@ main>.sec:first-child{padding-top:clamp(48px,7vw,96px)}
 <section class="sec contact" id="contact">
   <div class="wrap in">
     <div>
-      <figure><img src="assets/contact.webp?v=2" alt="Kanku Benjamin Tshishiku in a suit" width="1200" height="1800"></figure>
+      <figure><img src="assets/contact-cut.webp?v=1" alt="Kanku Benjamin Tshishiku in a suit" width="1200" height="1800"></figure>
     </div>
     <div>
       <p class="lab">Contact</p>
