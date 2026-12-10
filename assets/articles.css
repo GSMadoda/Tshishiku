@@ -72,7 +72,8 @@ footer{background:var(--deep);color:#c8d1e6;font-size:14.5px}
 .foot{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:36px}
 .foot img{height:64px;width:auto;margin-bottom:18px}
 .foot h4{color:#fff;font-size:14px;margin:0 0 12px}
-.foot a{display:block;text-decoration:none;padding:4px 0}
+.foot a{display:block;text-decoration:none;padding:4px 0;font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:600;font-size:18px}
+.foot p{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-weight:600;font-size:18px;line-height:1.55}
 .foot a:hover{color:#fff}
 .legal{max-width:1240px;margin:44px auto 0;padding-top:22px;border-top:1px solid #1a2647;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:#8d9ac0}
 .legal,.legal *{font-family:Manrope,system-ui,sans-serif}
