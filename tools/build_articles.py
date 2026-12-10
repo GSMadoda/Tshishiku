@@ -89,7 +89,8 @@ def splice(path, name, block):
 def main():
     items = load()
     splice(ART / "index.html", "articles:list", grid(items, ""))
-    splice(ROOT / "index.html", "articles:latest", grid(items[:3], "articles/"))
+    if "<!-- articles:latest -->" in (ROOT / "index.html").read_text(encoding="utf-8"):
+        splice(ROOT / "index.html", "articles:latest", grid(items[:3], "articles/"))
     for a in items:
         others = [b for b in items if b is not a][:3]
         block = ("" if not others else
@@ -99,7 +100,8 @@ def main():
 
     today = datetime.date.today().isoformat()
     newest = items[0]["date"] if items else today
-    urls = [(f"{SITE}/", today), (f"{SITE}/articles/", newest), (f"{SITE}/privacy.html", "2026-12-10")]
+    urls = [(f"{SITE}/", today)] + [(f"{SITE}/{p}", today) for p in ("practice.html", "firm.html", "attorney.html", "process.html", "questions.html", "contact.html")]
+    urls += [(f"{SITE}/articles/", newest), (f"{SITE}/privacy.html", "2026-12-10")]
     urls += [(f'{SITE}/articles/{a["file"]}', a["date"]) for a in items]
     xml = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

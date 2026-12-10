@@ -48,7 +48,7 @@ body{margin:0;background:var(--cream);color:var(--ink);font:16.5px/1.6 "Archivo"
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3,h4{margin:0;font-weight:500;color:var(--navy)}
-h2,h3{color:var(--gold)}
+h2{color:var(--gold)}
 p{margin:0}
 .serif{font-family:"Instrument Serif",Georgia,serif;font-optical-sizing:auto}
 .wrap{max-width:1360px;margin:0 auto;padding-inline:clamp(18px,4.5vw,56px)}
@@ -105,7 +105,7 @@ h2{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(34px,5vw,78px);l
 .row li{padding:4px 0;border-top:1px solid var(--rule-soft)}
 .row li:first-child{border-top:0;padding-top:0}
 .row:hover{padding-left:8px}
-.row:hover h3{color:var(--navy)}
+.row:hover h3{color:#000}
 /* ---------- navy band ---------- */
 .band{background:var(--navy-2);color:var(--cream)}
 .band h2{color:var(--gold-lt)}
@@ -149,7 +149,7 @@ summary::after{content:"+";position:absolute;right:4px;top:50%;transform:transla
 details[open] summary::after{content:"\2013"}
 details p{padding:0 40px 24px 0;font-size:15.5px;color:var(--mute);max-width:56ch}
 .rights{background:var(--navy-2);color:var(--cream);padding:clamp(26px,3vw,38px)}
-.rights h3{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(24px,2.4vw,32px);color:var(--gold-lt);margin-bottom:12px}
+.rights h3{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(24px,2.4vw,32px);color:var(--cream);margin-bottom:12px}
 .rights>p{font-size:14.5px;color:rgba(240,238,237,.72);margin-bottom:20px}
 .right{border-top:1px solid rgba(240,238,237,.22);padding:14px 0}
 .right b{display:block;font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:20px;font-weight:400;color:#fff;margin-bottom:4px}
@@ -159,7 +159,7 @@ details p{padding:0 40px 24px 0;font-size:15.5px;color:var(--mute);max-width:56c
 .read .in{display:grid;grid-template-columns:180px minmax(0,1fr) auto;gap:clamp(16px,3vw,40px);align-items:baseline;padding-block:clamp(22px,3vw,34px);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);text-decoration:none}
 .read h3{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(21px,2.4vw,30px);line-height:1.1;max-width:26ch}
 .read .date{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
-.read:hover h3{color:var(--navy)}
+.read:hover h3{color:#000}
 .read:hover .arrow{transform:translateX(5px)}
 .arrow{transition:transform .2s;font-size:20px;color:var(--navy)}
 /* ---------- contact ---------- */
@@ -247,23 +247,25 @@ footer{background:var(--navy-2);color:rgba(240,238,237,.78)}
   h2{font-size:clamp(32px,9vw,48px)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.nav a[aria-current="page"]{border-bottom-color:var(--cream)}
+main>.sec:first-child{padding-top:clamp(48px,7vw,96px)}
 </style>
 </head>
 <body>
 
 <header>
   <div class="wrap head">
-    <a class="brand" href="#top" aria-label="Tshishiku Attorneys Inc., home"><img src="assets/logo-cream.png" alt="Tshishiku Attorneys Inc." width="2061" height="1168"></a>
+    <a class="brand" href="./" aria-label="Tshishiku Attorneys Inc., home"><img src="assets/logo-cream.png" alt="Tshishiku Attorneys Inc." width="2061" height="1168"></a>
     <nav class="nav" id="nav">
-      <a href="#practice">Practice</a>
-      <a href="#firm">The firm</a>
-      <a href="#attorney">Attorney</a>
-      <a href="#process">Process</a>
-      <a href="#faq">Questions</a>
+      <a href="practice.html">Practice</a>
+      <a href="firm.html">The firm</a>
+      <a href="attorney.html">Attorney</a>
+      <a href="process.html">Process</a>
+      <a href="questions.html">Questions</a>
       <a href="articles/">Articles</a>
-      <a href="#contact">Contact</a>
+      <a href="contact.html">Contact</a>
     </nav>
-    <a class="btn" href="#contact">Book a consultation</a>
+    <a class="btn" href="contact.html">Book a consultation</a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
   </div>
 </header>
@@ -277,14 +279,12 @@ footer{background:var(--navy-2);color:rgba(240,238,237,.78)}
       <h1>Where your legal rights matter and your voice is heard.</h1>
       <p class="lead">Tshishiku Attorneys Inc. is a litigation practice in Kempton Park. Criminal defence, civil claims, labour, family, deceased estates and immigration, for people who cannot afford to get this wrong.</p>
       <div class="cta">
-        <a class="btn" href="#contact">Book a consultation</a>
-        <a class="tel" data-tel href="tel:">Call the office</a>
+        <a class="btn" href="contact.html">Book a consultation</a>
       </div>
     </div>
     <figure><img src="assets/story-main.webp" alt="Kanku Benjamin Tshishiku, director of Tshishiku Attorneys Inc." width="1200" height="1800" fetchpriority="high"></figure>
   </div>
 </section>
-
 <section class="creds" aria-label="Registration">
   <div class="wrap">
     <div>Legal Practice Council &middot; firm no. 76233</div>
@@ -293,140 +293,6 @@ footer{background:var(--navy-2);color:rgba(240,238,237,.78)}
     <div>Gauteng and nationwide</div>
   </div>
 </section>
-
-<section class="sec" id="practice">
-  <div class="wrap">
-    <p class="lab">Practice</p>
-    <h2>What we do</h2>
-    <p class="dek">Six areas, one office, and the same attorney on your file from start to finish.</p>
-    <div class="rows">
-      <a class="row" href="#contact" data-type="Criminal matter">
-        <span class="n">01</span>
-        <h3>Criminal litigation</h3>
-        <p>Arrest, bail, trial and appeal, from the first appearance onwards.</p>
-        <ul><li>Bail applications</li><li>Unlawful arrest</li><li>Trial defence</li><li>Appeals</li></ul>
-      </a>
-      <a class="row" href="#contact" data-type="Civil dispute">
-        <span class="n">02</span>
-        <h3>Civil litigation</h3>
-        <p>Claims and disputes in the Magistrates&rsquo; and High Court.</p>
-        <ul><li>Contract disputes</li><li>Debt recovery and defence</li><li>Road Accident Fund claims</li></ul>
-      </a>
-      <a class="row" href="#contact" data-type="Labour or dismissal">
-        <span class="n">03</span>
-        <h3>Labour law</h3>
-        <p>Dismissals, CCMA referrals and workplace disputes, for employees and employers.</p>
-        <ul><li>Unfair dismissal</li><li>CCMA and bargaining councils</li><li>Disciplinary hearings</li></ul>
-      </a>
-      <a class="row" href="#contact" data-type="Family or divorce">
-        <span class="n">04</span>
-        <h3>Family law</h3>
-        <p>Divorce, care of children and maintenance, handled quietly.</p>
-        <ul><li>Divorce</li><li>Care and contact</li><li>Maintenance</li></ul>
-      </a>
-      <a class="row" href="#contact" data-type="Deceased estate">
-        <span class="n">05</span>
-        <h3>Deceased estates</h3>
-        <p>Reporting and administering an estate after a death in the family.</p>
-        <ul><li>Reporting the estate</li><li>Administration</li><li>Distribution to heirs</li></ul>
-      </a>
-      <a class="row" href="#contact" data-type="Immigration">
-        <span class="n">06</span>
-        <h3>Immigration</h3>
-        <p>Permits, visas, appeals and reviews.</p>
-        <ul><li>Permits and visas</li><li>Status applications</li><li>Appeals and reviews</li></ul>
-      </a>
-    </div>
-  </div>
-</section>
-
-<section class="sec band" id="firm">
-  <div class="wrap in">
-    <div>
-      <p class="lab">The firm</p>
-      <h2>The firm</h2>
-      <div class="body">
-        <p>Many people are victims of injustice, exploitation and unlawful conduct, yet lack the means to stand up for their rights. Tshishiku Attorneys Inc. exists to bridge that gap.</p>
-        <p>Behind every matter is a person, a family and a story. We meet each one with compassion, respect, integrity and dedication.</p>
-      </div>
-      <blockquote>Where your rights matter, your voice is heard, and justice is pursued.</blockquote>
-    </div>
-    <figure><img src="assets/values-band.webp" alt="Kanku Benjamin Tshishiku in a suit" width="1200" height="1800"></figure>
-  </div>
-</section>
-
-<section class="sec" id="values">
-  <div class="wrap">
-    <p class="lab">Standards</p>
-    <h2>What we stand for</h2>
-    <div class="vals">
-      <div class="val"><h3>Integrity</h3><p>Honest advice, clear fees, and no promises about outcomes we cannot keep.</p></div>
-      <div class="val"><h3>Excellence</h3><p>Thorough preparation for every hearing, every filing and every client.</p></div>
-      <div class="val"><h3>Compassion</h3><p>Respect for the person behind the case, from the first call to the final order.</p></div>
-      <div class="val"><h3>Justice</h3><p>Legal guidance for everyone, whatever their means.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec att" id="attorney">
-  <div class="wrap in">
-    <figure><img src="assets/attorney.webp" alt="Kanku Benjamin Tshishiku in court dress" width="1200" height="1800"></figure>
-    <div>
-      <p class="lab">Our attorney</p>
-      <h2>Kanku Benjamin Tshishiku</h2>
-      <p class="role">Director, Tshishiku Attorneys Inc.</p>
-      <p class="bio">Kanku founded the firm in Kempton Park. He appears in the Magistrates&rsquo; and High Courts, acts for individuals and families, for small and large businesses and for municipalities, and takes referrals from other attorneys. He works on every file himself, so you always know who is answering for your matter.</p>
-      <dl class="facts">
-        <div><dt>Courts</dt><dd>Magistrates&rsquo; and High Court</dd></div>
-        <div><dt>Focus</dt><dd>Criminal and civil litigation</dd></div>
-        <div><dt>Based in</dt><dd>Glen Marais, Kempton Park</dd></div>
-        <div><dt>Serving</dt><dd>Gauteng and nationwide</dd></div>
-        <div><dt>LPC firm no.</dt><dd>76233</dd></div>
-        <div><dt>Fidelity Fund</dt><dd>FFC99284/2026</dd></div>
-      </dl>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="process">
-  <div class="wrap">
-    <p class="lab">How it works</p>
-    <h2>From the first call</h2>
-    <div class="steps">
-      <div class="step"><span class="n">One</span><h3>Tell us what happened</h3><p>Call, WhatsApp or send the form. A few lines is enough to start.</p></div>
-      <div class="step"><span class="n">Two</span><h3>First consultation</h3><p>We read what you have, explain where you stand and tell you what the law allows, in plain language.</p></div>
-      <div class="step"><span class="n">Three</span><h3>Costs, agreed</h3><p>You get a plan, a likely timeline and a fee arrangement in writing before work starts.</p></div>
-      <div class="step"><span class="n">Four</span><h3>We act</h3><p>We appear, negotiate and keep you informed. You hear from us before you have to ask.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec faq" id="faq">
-  <div class="wrap in">
-    <div>
-      <p class="lab">Questions</p>
-      <h2>What people ask</h2>
-      <details open><summary>I have been arrested. What should I do?</summary><p>Stay calm and use your right to remain silent until you have spoken to an attorney. Ask to contact us, and do not sign any statement you do not understand. We can assist with bail applications and appear on your behalf.</p></details>
-      <details><summary>Is your attorney registered?</summary><p>Yes. Kanku Benjamin Tshishiku is an attorney registered with the Legal Practice Council, the body that regulates all attorneys and advocates in South Africa and replaced the provincial law societies. Tshishiku Attorneys Inc. is registered with the Council in Gauteng as firm number 76233. He also holds a Fidelity Fund Certificate for 2026 (FFC99284/2026), which every attorney practising for their own account must hold, so money held in trust for you is backed by the Legal Practitioners&rsquo; Fidelity Fund.</p></details>
-      <details><summary>What happens at the first consultation?</summary><p>We listen to your account, look at any documents you have and explain where you stand. You leave knowing your options, the next steps and what they will cost.</p></details>
-      <details><summary>Which documents should I bring?</summary><p>Your ID, any court papers, charge sheets, summonses, contracts, letters of dismissal, payslips or correspondence linked to the matter. If you are unsure, bring everything and we will sort through it with you.</p></details>
-      <details><summary>Can I get help if I cannot afford a lawyer?</summary><p>Speak to us. We believe justice should not depend on means, and we will discuss fee arrangements openly. Where Legal Aid South Africa is a better fit, we will tell you so.</p></details>
-      <details><summary>Do you work outside Gauteng?</summary><p>Yes. We are based in Kempton Park and appear in Magistrates&rsquo; and High Courts in Gauteng, and take on matters nationwide.</p></details>
-      <details><summary>Is my information kept confidential?</summary><p>Always. Everything you tell us is protected by attorney and client privilege, and we handle your personal information in line with the Protection of Personal Information Act (POPIA).</p></details>
-    </div>
-    <aside class="rights" aria-label="Know your rights">
-      <h3>Know your rights</h3>
-      <p>The Constitution protects you from the moment you are arrested.</p>
-      <div class="right"><b>35(1)(a)</b><span>You may stay silent, and you must be told that you have this right.</span></div>
-      <div class="right"><b>35(1)(c)</b><span>You cannot be forced to make a confession or an admission.</span></div>
-      <div class="right"><b>35(1)(d)</b><span>You must be in court within 48 hours, or by the end of the next court day.</span></div>
-      <div class="right"><b>35(2)(b)</b><span>You may choose a lawyer and consult with them.</span></div>
-      <div class="right"><b>35(2)(c)</b><span>If substantial injustice would otherwise follow, the state must pay for your lawyer.</span></div>
-      <small>General information, not legal advice on your matter.</small>
-    </aside>
-  </div>
-</section>
-
 <section class="sec read" id="reading">
   <div class="wrap">
     <p class="lab">Reading</p>
@@ -435,45 +301,6 @@ footer{background:var(--navy-2);color:rgba(240,238,237,.78)}
       <h3>Arrested in South Africa? Your rights in the first 48 hours</h3>
       <span class="arrow">&rarr;</span>
     </a>
-  </div>
-</section>
-
-<section class="sec contact" id="contact">
-  <div class="wrap in">
-    <div>
-      <figure><img src="assets/contact.webp" alt="Kanku Benjamin Tshishiku in a suit" width="1200" height="1800"></figure>
-    </div>
-    <div>
-      <p class="lab">Contact</p>
-      <h2>Talk to us</h2>
-      <p class="dek">Tell us briefly what happened. We will come back to you to arrange a consultation, at the office, by phone or by video call.</p>
-      <form id="enquiry" novalidate>
-        <div class="fgrid">
-          <div><label for="f-name">Full name</label><input id="f-name" name="name" autocomplete="name" required></div>
-          <div><label for="f-phone">Phone or WhatsApp</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
-          <div><label for="f-type">Type of matter</label>
-            <select id="f-type" name="type"><option>Criminal matter</option><option>Civil dispute</option><option>Labour or dismissal</option><option>Family or divorce</option><option>Deceased estate</option><option>Immigration</option><option>Something else</option></select></div>
-          <div><label for="f-mode">Consultation</label>
-            <select id="f-mode" name="mode"><option>At the office in Kempton Park</option><option>Phone call</option><option>Video call</option></select></div>
-          <div><label for="f-date">Preferred date</label><input id="f-date" name="date" type="date" required></div>
-          <div><label for="f-time">Preferred time</label>
-            <select id="f-time" name="time"><option>Morning</option><option>Afternoon</option><option>Any time</option></select></div>
-          <div class="full"><label for="f-msg">What is it about?</label><textarea id="f-msg" name="message" required placeholder="A few lines is enough. Please do not include sensitive documents here."></textarea></div>
-          <label class="chk full" for="f-popia"><input id="f-popia" type="checkbox" required><span>I agree that Tshishiku Attorneys Inc. may use these details to arrange my consultation, in line with POPIA and the <a href="privacy.html">privacy policy</a>. I understand my request is sent through WhatsApp.</span></label>
-        </div>
-        <div class="actions">
-          <button class="btn" type="submit">Send on WhatsApp</button>
-          <a class="btn line" id="viaEmail" href="#">Send by email instead</a>
-        </div>
-        <p class="note" id="note" role="status" hidden></p>
-      </form>
-      <p class="det">
-        57 Veld Street, Glen Marais<br>
-        Kempton Park, Gauteng<br>
-        <a data-tel href="tel:"></a><br>
-        <a href="mailto:info@tshishikuattorneys.co.za">info@tshishikuattorneys.co.za</a>
-      </p>
-    </div>
   </div>
 </section>
 
@@ -487,21 +314,21 @@ footer{background:var(--navy-2);color:rgba(240,238,237,.78)}
     </div>
     <div>
       <h4>Explore</h4>
-      <a href="#practice">Practice areas</a>
-      <a href="#firm">The firm</a>
-      <a href="#attorney">Our attorney</a>
-      <a href="#faq">Questions</a>
+      <a href="practice.html">Practice areas</a>
+      <a href="firm.html">The firm</a>
+      <a href="attorney.html">Our attorney</a>
+      <a href="questions.html">Questions</a>
       <a href="articles/">Articles</a>
       <a href="privacy.html">Privacy policy</a>
     </div>
     <div>
       <h4>Practice</h4>
-      <a href="#practice">Criminal litigation</a>
-      <a href="#practice">Civil litigation</a>
-      <a href="#practice">Labour law</a>
-      <a href="#practice">Family law</a>
-      <a href="#practice">Deceased estates</a>
-      <a href="#practice">Immigration</a>
+      <a href="practice.html">Criminal litigation</a>
+      <a href="practice.html">Civil litigation</a>
+      <a href="practice.html">Labour law</a>
+      <a href="practice.html">Family law</a>
+      <a href="practice.html">Deceased estates</a>
+      <a href="practice.html">Immigration</a>
     </div>
     <div>
       <h4>Contact</h4>
@@ -515,7 +342,7 @@ footer{background:var(--navy-2);color:rgba(240,238,237,.78)}
     <span>LPC firm no. 76233 &middot; Information on this site is general and is not legal advice.</span>
   </div>
 </footer>
-<a class="fab" data-wa href="#contact" hidden>WhatsApp us</a>
+<a class="fab" data-wa href="contact.html" hidden>WhatsApp us</a>
 
 <script>
 {
@@ -529,9 +356,10 @@ const btn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
 btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
 nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');btn.setAttribute('aria-expanded',false)}});
 
-document.querySelectorAll('[data-type]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('f-type').value=a.dataset.type}));
 
 const form=document.getElementById('enquiry'),note=document.getElementById('note');
+if(form){
+const qt=new URLSearchParams(location.search).get('type');if(qt){const sel=document.getElementById('f-type');if([...sel.options].some(o=>o.value===qt||o.text===qt))sel.value=qt;}
 const g=id=>document.getElementById(id);
 const pad=n=>String(n).padStart(2,'0'),now=new Date(),today=now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
 g('f-date').min=today;
@@ -564,6 +392,7 @@ g('viaEmail').addEventListener('click',e=>{
 });
 const fab=document.querySelector('[data-fab]');
 if(fab&&'IntersectionObserver' in window)new IntersectionObserver(([en])=>fab.classList.toggle('off',en.isIntersecting),{threshold:.12}).observe(form);
+}
 }
 </script>
 <script src="assets/analytics.js"></script>
