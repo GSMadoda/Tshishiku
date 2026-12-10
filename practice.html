@@ -186,6 +186,7 @@ footer{background:var(--navy-2);color:rgba(240,238,237,.78)}
 .ph-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(28px,5vw,76px);align-items:end}
 .side{margin:0}
 .side img{width:100%;height:auto;border-radius:2px}
+.side.after{max-width:520px;margin:clamp(36px,5vw,64px) auto 0}
 .faq .side{margin-bottom:clamp(20px,2.6vw,30px)}
 .legal{padding-block:18px 26px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:rgba(240,238,237,.55)}
 .fab{position:fixed;right:clamp(14px,2vw,24px);bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--navy);color:var(--cream);text-decoration:none;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:13px 18px;border-radius:2px;box-shadow:0 6px 24px rgba(14,28,50,.18)}
@@ -260,13 +261,8 @@ main>.sec:first-child{padding-top:clamp(48px,7vw,96px)}
 
 <section class="sec" id="practice">
   <div class="wrap">
-    <div class="ph-grid">
-      <div>
-        <p class="lab">Practice</p>
-        <h2>What we do</h2>
-      </div>
-      <figure class="side"><img src="assets/practice.webp?v=1" alt="Kanku Benjamin Tshishiku in court dress" width="900" height="1350" loading="lazy"></figure>
-    </div>
+    <p class="lab">Practice</p>
+    <h2>What we do</h2>
     <div class="rows">
       <a class="row" href="contact.html?type=Criminal+matter">
         <span class="n">01</span>
@@ -305,6 +301,7 @@ main>.sec:first-child{padding-top:clamp(48px,7vw,96px)}
         <ul><li>Permits and visas</li><li>Status applications</li><li>Appeals and reviews</li></ul>
       </a>
     </div>
+    <figure class="side after"><img src="assets/practice.webp?v=1" alt="Kanku Benjamin Tshishiku in court dress" width="900" height="1350" loading="lazy"></figure>
   </div>
 </section>
 
@@ -314,7 +311,6 @@ main>.sec:first-child{padding-top:clamp(48px,7vw,96px)}
   <div class="wrap foot">
     <div>
       <img src="assets/logo-cream.png" alt="Tshishiku Attorneys Inc." width="2061" height="1168">
-      <p>Where your rights matter, your voice is heard, and justice is pursued.</p>
     </div>
     <div>
       <h4>Explore</h4>
